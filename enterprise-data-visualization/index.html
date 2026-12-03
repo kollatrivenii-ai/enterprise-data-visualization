@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enterprise Data Visualization</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside>
+    <div>
+      <h1>Enterprise Data Visualization</h1>
+      <p>Sales performance, 2025 to 2026</p>
+    </div>
+    <div><label class="l" for="year">Year</label>
+      <select id="year"><option value="all">All years</option><option>2025</option><option>2026</option></select></div>
+    <div><label class="l" for="product">Product</label>
+      <select id="product"></select></div>
+    <fieldset><legend>Regions</legend><div class="chips" id="regions"></div></fieldset>
+    <button class="reset" id="reset">Reset filters</button>
+  </aside>
+  <main>
+    <section class="kpis" id="kpis" aria-label="Key figures"></section>
+    <div class="row">
+      <div class="panel"><h2>Monthly revenue</h2><div class="box"><canvas id="cLine" role="img" aria-label="Monthly revenue line chart"></canvas></div></div>
+      <div class="panel"><h2>Revenue by product</h2><div class="box"><canvas id="cDonut" role="img" aria-label="Revenue by product"></canvas></div></div>
+    </div>
+    <div class="row2">
+      <div class="panel"><h2>Revenue by region</h2><div class="box"><canvas id="cBar" role="img" aria-label="Revenue by region"></canvas></div></div>
+      <div class="panel"><h2>Region detail</h2><div class="scroll" id="tbl"></div></div>
+    </div>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
